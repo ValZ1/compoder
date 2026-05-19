@@ -1,0 +1,3 @@
+[submodule "compoder"]
+	path = compoder
+	url = https://github.com/ValZ1/compoder.git
